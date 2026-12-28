@@ -4,26 +4,45 @@
     <img src="assets/banner-light.svg" width="540" alt="Papilio Documents">
   </picture>
   <h1>Papilio Documents</h1>
-  <p>Word documents and PowerPoint presentations in Python.</p>
-
-[فارسی](README.fa.md) · [Verification plan](tests/README.md) · [MIT](LICENSE)
-
 </div>
 
-## Development status
+[فارسی](README.fa.md) · [Guides](docs/README.md) · [Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE)
 
-This private scaffold provides an importable package for Python 3.11+.
-The feature API is still in design.
+Read and edit Word documents, presentations, worksheets and delimited files. Select format dependencies individually.
 
-[Existing implementation](https://github.com/PapilioAPI/papilio-files/tree/main/src/papilio_files/document)
+Use the CSV module directly or select the Office format you need. Row readers let the caller decide how many rows to consume.
 
-## Local installation
+## Install from source
 
-Run these commands from the repository root in a virtual environment.
+Development build • Python >=3.11. Run in a virtual environment from the repository root.
 
 ```sh
-python -m pip install .
-python -c "import papilio_documents"
+python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" .
 ```
 
-A successful import exits silently.
+Git installs the related packages from their main branches. Pin each reference to a commit for reproducible builds.
+
+## Example
+
+```python
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from papilio_documents import csv
+
+with TemporaryDirectory() as folder:
+    path = Path(folder) / "items.csv"
+    csv.create(path, [["id"], ["42"]])
+    assert list(csv.rows(path)) == [["id"], ["42"]]
+```
+
+## Optional features
+
+`docx`, `pptx`, `xlsx`, `pdf`, `all`
+
+Example installation
+
+```sh
+python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" ".[docx]"
+```
+
+[Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-documents/issues)
