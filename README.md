@@ -1,9 +1,9 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="540" alt="Papilio Documents">
+    <img src="assets/banner-light.svg" width="1120" alt="Papilio Docs">
   </picture>
-  <h1>Papilio Documents</h1>
+  <h1>Papilio Docs</h1>
 </div>
 
 [فارسی](README.fa.md) · [Guides](docs/README.md) · [Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE)
@@ -12,9 +12,9 @@ Read and edit Word documents, presentations, worksheets and delimited files. Sel
 
 Use the CSV module directly or select the Office format you need. Row readers let the caller decide how many rows to consume.
 
-## Install from source
+## Install from a checkout
 
-Development build • Python >=3.11. Run in a virtual environment from the repository root.
+Python >=3.11 · Run from the repository root in a virtual environment.
 
 ```sh
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" .
@@ -27,7 +27,7 @@ Git installs the related packages from their main branches. Pin each reference t
 ```python
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from papilio_documents import csv
+from papilio_docs import csv
 
 with TemporaryDirectory() as folder:
     path = Path(folder) / "items.csv"
@@ -45,4 +45,8 @@ Example installation
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" ".[docx]"
 ```
 
-[Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-documents/issues)
+## Related packages
+
+[`papilio-files`](https://github.com/PapilioAPI/papilio-files) · [`papilio-tabular`](https://github.com/PapilioAPI/papilio-tabular) · [`papilio-pdf`](https://github.com/PapilioAPI/papilio-pdf) · [All Papilio packages](https://github.com/PapilioAPI/papilio#explore-the-ecosystem)
+
+[Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-docs/issues)

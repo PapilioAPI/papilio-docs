@@ -1,9 +1,9 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="540" alt="Papilio Documents">
+    <img src="assets/banner-light.svg" width="1120" alt="Papilio Docs">
   </picture>
-  <h1>Papilio Documents</h1>
+  <h1>Papilio Docs</h1>
 </div>
 
 [English](README.md) · [راهنما](docs/README.md) · [معماری](ARCHITECTURE.md) · [مشارکت](CONTRIBUTING.md) · [امنیت](SECURITY.md) · [MIT](LICENSE)
@@ -12,9 +12,9 @@
 
 CSV آماده است. برای فرمت‌های Office افزونهٔ همان فرمت را نصب کنید. تعداد ردیف‌های خوانده‌شده در اختیار مصرف‌کننده است.
 
-## نصب از سورس
+## نصب از کد محلی
 
-نسخهٔ توسعه • پایتون >=3.11. در محیط مجازی و از ریشهٔ مخزن اجرا کنید.
+پایتون >=3.11 · دستور را از ریشهٔ مخزن در یک محیط مجازی اجرا کنید.
 
 ```sh
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" .
@@ -27,7 +27,7 @@ python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio
 ```python
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from papilio_documents import csv
+from papilio_docs import csv
 
 with TemporaryDirectory() as folder:
     path = Path(folder) / "items.csv"
@@ -45,4 +45,8 @@ with TemporaryDirectory() as folder:
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" ".[docx]"
 ```
 
-[راهنمای استفاده و تنظیمات](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-documents/issues)
+## بسته‌های مرتبط
+
+[`papilio-files`](https://github.com/PapilioAPI/papilio-files) · [`papilio-tabular`](https://github.com/PapilioAPI/papilio-tabular) · [`papilio-pdf`](https://github.com/PapilioAPI/papilio-pdf) · [همهٔ بسته‌های Papilio](https://github.com/PapilioAPI/papilio/blob/main/README.fa.md#ابزارهای-اکوسیستم)
+
+[راهنمای استفاده و تنظیمات](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-docs/issues)
