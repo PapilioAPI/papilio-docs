@@ -22,5 +22,5 @@ with TemporaryDirectory() as folder:
 - `docx` — `python-docx>=1.2,<2`
 - `pptx` — `python-pptx>=1,<2`
 - `xlsx` — `openpyxl>=3.1,<4`, `defusedxml>=0.7,<1`
-- `pdf` — `papilio-pdf==0.1.0.dev0`
+- `pdf` — `papilio-pdf==0.1.0`
 - `all` — `papilio-docs[docx,pdf,pptx,xlsx]`
