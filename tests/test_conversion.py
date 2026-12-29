@@ -5,7 +5,7 @@ from papilio_pdf import metadata
 
 def test_document(tmp_path):
     pypdf = pytest.importorskip("pypdf")
-    from papilio_documents import conversion as document
+    from papilio_docs import conversion as document
 
     src = tmp_path / "a.pdf"
     dst = tmp_path / "merged.pdf"

@@ -1,4 +1,4 @@
-# Papilio Documents architecture
+# Papilio Docs architecture
 
 Read and edit Word documents, presentations, worksheets and delimited files. Select format dependencies individually.
 
@@ -8,7 +8,7 @@ Use the CSV module directly or select the Office format you need. Row readers le
 
 ## Package boundary
 
-The repository builds `papilio_documents` from the directory of the same name at the repository root. Start at [the public API](papilio_documents/__init__.py).
+The repository builds `papilio_docs` from the directory of the same name at the repository root. Start at [the public API](papilio_docs/__init__.py).
 
 The package groups its public code under `conversion.py`, `csv`, `docx`, `pptx`, `xlsx`.
 
@@ -16,10 +16,10 @@ The package groups its public code under `conversion.py`, `csv`, `docx`, `pptx`,
 
 ```mermaid
 graph LR
-    papilio-documents --> papilio-files
-    papilio-documents -. optional .-> papilio-pdf
+    papilio-docs --> papilio-files
+    papilio-docs -. optional .-> papilio-pdf
 ```
 
 ## Import migration
 
-This project owns the `document` functionality extracted from `papilio-files`. Import it through `papilio_documents`. [See usage](docs/README.md).
+This project owns the `document` functionality extracted from `papilio-files`. Import it through `papilio_docs`. [See usage](docs/README.md).

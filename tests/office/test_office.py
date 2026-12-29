@@ -1,6 +1,6 @@
 import pytest
 
-from papilio_documents import docx, pptx, xlsx
+from papilio_docs import docx, pptx, xlsx
 
 
 def test_word(tmp_path):

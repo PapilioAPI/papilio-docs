@@ -1,4 +1,4 @@
-# Contributing to Papilio Documents
+# Contributing to Papilio Docs
 
 Work in an isolated Python environment (>=3.11). Read [the package boundaries](ARCHITECTURE.md) before changing public behavior. Include a focused regression test with each behavior change.
 

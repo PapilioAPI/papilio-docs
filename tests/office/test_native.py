@@ -1,7 +1,7 @@
 import pytest
 from papilio_files.tools.exceptions import FilePropertyExc
 
-from papilio_documents import csv, docx, pptx, xlsx
+from papilio_docs import csv, docx, pptx, xlsx
 
 
 def test_csv(tmp_path):

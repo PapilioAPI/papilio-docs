@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 -30 460 460" role="img" aria-labelledby="papilio-title">
-  <title id="papilio-title">papilio-documents</title>
+  <title id="papilio-title">papilio-docs</title>
   <defs>
     <linearGradient id="family" x1="0" x2="0" y1="0" y2="100%">
       <stop stop-color="#ffffff"/><stop offset="1" stop-color="#d0dbe0"/>

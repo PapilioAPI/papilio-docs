@@ -1,9 +1,7 @@
 # Office formats
 
-## Office formats
-
 ~~~python
-from papilio_documents import docx, pptx, xlsx
+from papilio_docs import docx, pptx, xlsx
 
 
 def report(directory):

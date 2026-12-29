@@ -3,9 +3,9 @@ requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
 
 [project]
-name = "papilio-documents"
+name = "papilio-docs"
 version = "0.1.0.dev0"
-description = "Word documents and PowerPoint presentations in Python"
+description = "Read, write and edit Word, PowerPoint, Excel and CSV files"
 requires-python = ">=3.11"
 readme = "README.md"
 license = "MIT"
@@ -17,30 +17,30 @@ docx = ["python-docx>=1.2,<2"]
 pptx = ["python-pptx>=1,<2"]
 xlsx = ["openpyxl>=3.1,<4", "defusedxml>=0.7,<1"]
 pdf = ["papilio-pdf==0.1.0.dev0"]
-all = ["papilio-documents[docx,pdf,pptx,xlsx]"]
+all = ["papilio-docs[docx,pdf,pptx,xlsx]"]
 
 [dependency-groups]
 test = ["papilio-pdf==0.1.0.dev0", "papilio-image==0.1.0.dev0", "pytest>=9,<10", "anyio>=4.12,<5"]
 dev = ["ruff>=0.15,<1", "pyright>=1.1.390,<2"]
 
 [tool.hatch.build.targets.wheel]
-packages = ["papilio_documents"]
+packages = ["papilio_docs"]
 
 [tool.ruff]
 line-length = 100
 [tool.ruff.lint]
 select = ["E","F","I"]
 [tool.pyright]
-include = ["papilio_documents", "tests"]
+include = ["papilio_docs", "tests"]
 pythonVersion = "3.11"
 typeCheckingMode = "standard"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
 [project.urls]
-Source = "https://github.com/PapilioAPI/papilio-documents"
-Documentation = "https://github.com/PapilioAPI/papilio-documents/tree/main/docs"
-Issues = "https://github.com/PapilioAPI/papilio-documents/issues"
+Source = "https://github.com/PapilioAPI/papilio-docs"
+Documentation = "https://github.com/PapilioAPI/papilio-docs/tree/main/docs"
+Issues = "https://github.com/PapilioAPI/papilio-docs/issues"
 
 [tool.hatch.build.targets.sdist]
-only-include = ["papilio_documents", "tests", "docs", "assets", "benchmarks", "scripts", "typings", "CHANGELOG.md", "LICENSE", "README.md", "README.fa.md", "SECURITY.md", "CONTRIBUTING.md", "ARCHITECTURE.md", "pyproject.toml"]
+only-include = ["papilio_docs", "tests", "docs", "assets", "benchmarks", "scripts", "typings", "CHANGELOG.md", "LICENSE", "README.md", "README.fa.md", "SECURITY.md", "CONTRIBUTING.md", "ARCHITECTURE.md", "pyproject.toml"]

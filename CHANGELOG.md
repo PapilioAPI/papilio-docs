@@ -2,4 +2,4 @@
 
 ## Unreleased
 
-Read and edit Word documents, presentations, worksheets and delimited files. Select format dependencies individually.
+- Use `papilio-docs` for installation and `papilio_docs` for the CSV, Word, PowerPoint and Excel modules.
