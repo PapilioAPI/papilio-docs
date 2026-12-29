@@ -4,23 +4,23 @@ build-backend = "hatchling.build"
 
 [project]
 name = "papilio-docs"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "Read, write and edit Word, PowerPoint, Excel and CSV files"
 requires-python = ">=3.11"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-dependencies = ["papilio-files==0.1.0.dev0"]
+dependencies = ["papilio-files==0.1.0"]
 
 [project.optional-dependencies]
 docx = ["python-docx>=1.2,<2"]
 pptx = ["python-pptx>=1,<2"]
 xlsx = ["openpyxl>=3.1,<4", "defusedxml>=0.7,<1"]
-pdf = ["papilio-pdf==0.1.0.dev0"]
+pdf = ["papilio-pdf==0.1.0"]
 all = ["papilio-docs[docx,pdf,pptx,xlsx]"]
 
 [dependency-groups]
-test = ["papilio-pdf==0.1.0.dev0", "papilio-image==0.1.0.dev0", "pytest>=9,<10", "anyio>=4.12,<5"]
+test = ["papilio-pdf==0.1.0", "papilio-image==0.1.0", "pytest>=9,<10", "anyio>=4.12,<5"]
 dev = ["ruff>=0.15,<1", "pyright>=1.1.390,<2"]
 
 [tool.hatch.build.targets.wheel]
@@ -44,3 +44,6 @@ Issues = "https://github.com/PapilioAPI/papilio-docs/issues"
 
 [tool.hatch.build.targets.sdist]
 only-include = ["papilio_docs", "tests", "docs", "assets", "benchmarks", "scripts", "typings", "CHANGELOG.md", "LICENSE", "README.md", "README.fa.md", "SECURITY.md", "CONTRIBUTING.md", "ARCHITECTURE.md", "pyproject.toml"]
+
+[tool.flow.test]
+extras = ["all"]
